@@ -38,3 +38,17 @@ def copy_report(
     print(src_path, tgt_path)
     print(src_script_path, tgt_script_path)# # # ## 
 ```
+
+### Link formatter
+
+```
+  "formatter": function (value, row, column, data, default_formatter) {
+    value = default_formatter(value, row, column, data);
+
+    if (column.fieldname == "employee_name") {
+      value = `<a target="_blank" href="/app/employee/${data['employee']}" data-doctype="Employee">${data['employee_name']}</a>`;
+    }
+    return value;
+  },
+
+```
