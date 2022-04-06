@@ -1,4 +1,4 @@
-### duplicate script report
+### Duplicate script report
 
 
 ```
